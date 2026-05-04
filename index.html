@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Storyteling</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section id="scene-1" class="s1">
+
+    <div class="s1-bg"></div>
+
+    <div class="screen s1-title">
+      <p class="caption">Le Nageur - Gustave Caillebotte - 1877</p>
+      <div>
+        <h1 class="headline">LES BAIGNEURS SONT DE RETOUR<br>DANS LA SEINE</h1>
+        <p class="subheadline">Mais qu'en est-il de ses poissons&nbsp;?</p>
+      </div>
+    </div>
+
+    <div class="screen">
+      <div class="text-block">
+        <p>La Seine est l'un des fleuves les plus célèbres d'Europe.
+        Les Romains la vénéraient déjà sous le nom de <em>Sequana</em>, déesse des eaux.
+        Pendant des siècles, elle fut l’artère vitale de grandes villes françaises. 
+        Au fil des siècles, Troyes, Paris, Rouen et Le Havre ont toutes grandi sur ses rives. 
+        Elle inspira également les peintres impressionnistes, de Paris jusqu’à la Normandie, 
+        comme Claude Monet, qui s’installa à Giverny pour y peindre ses reflets.</p>
+        <p>Aujourd’hui, après cent ans d’interdiction, des baigneurs sont revenus y nager. 
+          Des champions olympiques y ont même disputé un triathlon.
+          Mais sous cette surface, une autre histoire se cache.
+          Celle des habitants que personne ne voit.</p>
+        <p class="invite">Plongeons-y.</p>
+      </div>
+    </div>
+
+    
+
+  </section>
+
+
+  <section id="scene-plongeon">
+    <div class="plongeon-sticky">
+      <div id="plongeon-bg-gradient" class="bg-abs"></div>
+      <img src="images/plongeur.png" id="plongeur-img" alt="" aria-hidden="true">
+    </div>
+  </section>
+
+
+  <section id="scene-2" data-theme="dark">
+
+    <canvas id="scene2-bg" class="bg-sticky"></canvas>
+
+    <div class="s2-layout">
+
+      <aside class="s2-sidebar">
+        <div id="scene2-bulles" class="bulles"></div>
+      </aside>
+
+      <div class="s2-main">
+
+        <div class="text-block">
+          <h2 class="headline">Un fleuve désertique </h2>
+          <p>Dans les années 1970, la Seine est l'une des rivières les plus polluées d'Europe. Les eaux usées de millions de Parisiens s'y déversent directement. Les usines rejettent leurs effluents sans traitement. Dans Paris intra-muros, des témoins parlent d'une eau noire, nauséabonde. Rien ne vit ici, ou presque.</p>
+          <p class="invite">Trois espèces seulement résident dans la Seine.</p>
+        </div>
+
+
+        <div class="fish-row">
+          <figure><img src="images/carpe.png" alt="Carpe">
+            <figcaption>Carpe<br></figcaption>
+          </figure>
+          <figure><img src="images/gardon.png" alt="Gardon">
+            <figcaption>Gardon<br></figcaption>
+          </figure>
+          <figure><img src="images/breme.png" alt="Brème">
+            <figcaption>Brème<br></figcaption>
+          </figure>
+        </div>
+
+        <div class="scroll-step" data-step="s2-chantier"></div>
+
+        <div class="text-block s2-left">
+          <h2 class="headline">Le grand chantier</h2>
+          <p>Face à cette pollution, un immense chantier de dépollution commence dans les années 1980. Des stations d'épuration sont construites. Celle d'Achères, deviendra la plus grande d'Europe. Les normes industrielles se durcissent, les rejets diminuent.</p>
+          <p>Lentement, la Seine commence à changer.</p>
+        </div>
+
+        <div class="s2-map s2-left">
+          <svg viewBox="0 0 780 150" preserveAspectRatio="xMidYMid meet">
+            <rect width="780" height="150" fill="#0d1a2a" rx="4"/>
+            <path d="M30 80 Q100 65 180 85 Q250 100 300 70 Q380 40 450 88 Q530 130 600 90 Q670 60 750 78"
+                  fill="none" stroke="#1a6b9a" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+            <text x="390" y="137" text-anchor="middle" fill="#1a6b9a" opacity=".5" font-size="11" font-style="italic" font-family="system-ui">La Seine</text>
+            <circle cx="180" cy="85" r="5" fill="#1a6b9a" stroke="white" stroke-width="2"/>
+            <text x="180" y="112" text-anchor="middle" fill="#aaa" font-size="12" font-family="system-ui">Paris</text>
+            <line x1="300" y1="64" x2="300" y2="46" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,3" opacity=".6"/>
+            <circle cx="300" cy="70" r="7" fill="#c0392b" stroke="white" stroke-width="2"/>
+            <text x="300" y="42" text-anchor="middle" fill="#c0392b" font-size="12" font-weight="600" font-family="system-ui">Achères</text>
+            <text x="300" y="28" text-anchor="middle" fill="#c0392b" font-size="10" font-style="italic" font-family="system-ui" opacity=".75">plus grande STEP d'Europe</text>
+            <circle cx="450" cy="88" r="5" fill="#1a6b9a" stroke="white" stroke-width="2"/>
+            <text x="450" y="115" text-anchor="middle" fill="#aaa" font-size="12" font-family="system-ui">Rouen</text>
+            <circle cx="750" cy="78" r="5" fill="#1a6b9a" stroke="white" stroke-width="2"/>
+            <text x="734" y="104" text-anchor="end" fill="#aaa" font-size="12" font-family="system-ui">Le Havre</text>
+          </svg>
+          <p>Stations d'épuration (STEP) le long de la Seine - non exhaustif</p>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+
+  <section id="scene-3" data-theme="immersive">
+
+    <canvas id="scene3-bg" class="bg-sticky"></canvas>
+
+    <div class="scrolly">
+
+       <div class="scrolly-viz" id="scene3-viz">
+        <div class="viz-panel"><p class="panel-title">Espèces recensées</p><svg id="s3-svg-esp"></svg></div>
+        <div class="viz-panel"><p class="panel-title">Nitrites — NO₂ (mg/L)</p><svg id="s3-svg-o2"></svg></div>
+        <div class="viz-panel"><p class="panel-title">DBO5 — demande biologique en oxygène (mg/L)</p><svg id="s3-svg-dbo5"></svg></div>
+      </div>
+
+      
+
+      <div class="scrolly-steps">
+
+        <div class="scroll-step" data-step="s3-intro">
+          <div class="step-card">
+            <h2 class="headline">Qualité de l'eau</h2>
+            <p>La <strong>DBO5</strong> mesure la matière organique polluante. Au-dessus de 3&nbsp;mg/L, les bactéries consomment l'oxygène et asphyxient la faune.</p>
+            <p>Les <strong>nitrites (NO₂⁻)</strong> trahissent un traitement insuffisant de l'azote. Toxiques pour les poissons dès 0,3&nbsp;mg/L, ils perturbent le transport de l'oxygène dans le sang.</p>
+          </div>
+        </div>
+
+        <div class="scroll-step" data-step="s3-1980">
+          <div class="step-card">
+            <p><strong>1980</strong> — La DBO5 oscille entre 5 et 7&nbsp;mg/L, largement au-dessus du seuil. Les nitrites dépassent le seuil de toxicité. La Seine reçoit encore une grande partie des eaux usées sans traitement suffisant.</p>
+          </div>
+        </div>
+
+        <div class="scroll-step" data-step="s3-1991">
+          <div class="step-card">
+            <p><strong>1991</strong> – DBO5 à 7,22&nbsp;mg/L et nitrites à 0,59&nbsp;mg/L : les deux indicateurs atteignent leur pire niveau. Paradoxalement, cela reflète la modernisation des stations d'épuration franciliennes, alors en transition vers le traitement de l'azote.</p>
+            <p>Malgré cette phase de pollution temporaire, le fleuve montre déjà des signes de vie : 5 espèces de poissons en 1984, 12 en 1988.</p>
+
+          </div>
+        </div>
+
+        <div class="scroll-step" data-step="s3-1998">
+          <div class="step-card">
+            <p><strong>1998</strong> – Les nitrites passent sous 0,3&nbsp;mg/L, et la DBO5 commence à baisser et la biodiversité explose : de 5 espèces en 1984 à 32 en 1995. Les efforts portent leurs fruits et des espèces sensibles recolonisent la Seine.</p>
+
+          </div>
+        </div>
+
+        <div class="scroll-step" data-step="s3-2005">
+          <div class="step-card">
+            <p><strong>2005</strong></p>
+
+          </div>
+        </div>
+
+        <div class="scroll-step" data-step="s3-2015">
+          <div class="step-card">
+            <p><strong>2015</strong></p>
+
+          </div>
+        </div>
+
+        <div class="scroll-step" data-step="s3-2025">
+          <div class="step-card">
+            <p><strong>2025</strong> – la Seine atteint 41 espèces de poissons et des niveaux de pollution historiquement bas. Mais l'indice écologique reste moyen : l'écosystème se reconstruit encore, face aux espèces invasives et aux vagues de chaleur.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+
+  <section id="scene-4" data-theme="micro">
+
+    <canvas id="scene4-bg" class="bg-sticky"></canvas>
+
+    <!-- Intro : texte gauche + photo droite -->
+    <div class="screen s4-intro">
+      <div class="text-block">
+        <h2 class="headline">L'eau est baignable.<br>Et l'écosystème&nbsp;?</h2>
+        <p>À l’approche des Jeux olympiques de Paris 2024, les efforts s’intensifient encore.
+L’objectif est ambitieux : rendre la Seine baignable, plus d’un siècle après son interdiction en 1923.
+Mais ces nouvelles interventions ont-elles seulement amélioré la qualité de l’eau ?
+
+</p>
+        <p>Et quel impact peuvent-elles avoir sur l’écosystème du fleuve ?</p>
+      </div>
+      <figure class="s4-photo-wrap reveal" style="--reveal-time:1.4s">
+        <img src="images/Hidalgo.png" class="photo-frame" alt="Anne Hidalgo">
+        <figcaption class="photo-caption">Anne Hidalgo dans la Seine — juillet 2024</figcaption>
+      </figure>
+    </div>
+
+    <!-- Scrolly : graphiques -->
+    <div class="scrolly">
+
+      <div class="scrolly-viz" id="scene4-viz">
+        <div class="viz-panel"><p class="panel-title">Entérocoques (NMP/100mL)</p><svg id="s4-svg-entero"></svg></div>
+        <div class="viz-panel"><p class="panel-title">I2M2 — invertébrés aquatiques (0–1)</p><svg id="s4-svg-i2m2"></svg></div>
+        <div class="viz-panel"><p class="panel-title">IPR — Indice Poisson Rivière</p><svg id="s4-svg-ipr"></svg></div>
+      </div>
+
+      <div class="scrolly-steps">
+
+        <div class="scroll-step" data-step="s4-entero">
+          <div class="step-card">
+            <p>Les entérocoques sont des bactéries fécales qui indiquent une contamination par les eaux usées. Les valeurs chutent fortement entre 2012 et 2014, rendant la Seine généralement baignable, mais les fortes pluies peuvent encore provoquer des pics temporaires.</p>
+          </div>
+        </div>
+
+        <div class="scroll-step" data-step="s4-i2m2">
+          <div class="step-card">
+            <p>L’indice I2M2 mesure l’état des invertébrés aquatiques (vers, larves, crustacés), essentiels à la chaîne alimentaire. Depuis 2015, il stagne autour de 0,4–0,5 : l’eau s’améliore, mais l’écosystème se restaure plus lentement.</p>
+          </div>
+        </div>
+
+        <div class="scroll-step" data-step="s4-ipr">
+          <div class="step-card">
+            <p>L’IPR évalue l’équilibre du peuplement piscicole. Malgré le retour des espèces, l’indice reste entre 10 et 25, indiquant un écosystème encore déséquilibré. La baignade est possible, mais la rivière n’a pas encore retrouvé son état naturel.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+
+  <section id="scene-nageur">
+    <canvas id="nageur-bg" class="bg-sticky"></canvas>
+    <div class="nageur-sticky">
+      <div id="nageur-wrap">
+        <img src="images/plongeur.png" id="nageur-img" alt="" aria-hidden="true">
+      </div>
+    </div>
+  </section>
+
+
+  <section id="scene-5" data-theme="micro">
+
+    <canvas id="scene5-bg" class="bg-sticky"></canvas>
+
+    <!-- Phoque : photo gauche, texte droite -->
+    <div class="screen s5-animal" data-step="s5-phoque" id="s5-phoque">
+      <div class="s4-intro">
+        <figure class="s5-photo-wrap reveal">
+          <img src="images/phoque.png" class="photo-frame" alt="Phoque dans la Seine">
+          <figcaption class="photo-caption">Phoque barbu</figcaption>
+        </figure>
+        <div class="text-block reveal" style="--reveal-offset:24px; --reveal-time:1.4s">
+          <h2 class="headline">Un visiteur inattendu</h2>
+          <p>Les humains ne sont pas les seules espèces rares à s'aventurer dans la Seine. Au printemps 2006, un phoque barbu est aperçu dans le fleuve. Cet animal de la banquise, théoriquement inadapté au climat de la région, évolue entre Rouen et Mantes-la-Jolie avant de repartir vers des eaux plus froides.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cachalot : texte gauche, photo droite -->
+    <div class="screen s5-animal" data-step="s5-cachalot" id="s5-cachalot">
+      <div class="s4-intro">
+        <div class="text-block reveal" style="--reveal-offset:24px; --reveal-time:1.4s">
+          <h2 class="headline">Un cachalot à Paris</h2>
+          <p>Depuis les années 2000, le nombre d'espèces observées dans la Seine augmente fortement, témoignant d'une amélioration progressive de la qualité de l'eau.
+Mais en 2017, les Parisiens découvrent une étonnante : un cachalot échoué quai de la Tournelle, en face de Notre-Dame. L'animal de 18 mètres gît là, entouré de scientifiques en blouses blanches. L'odeur de décomposition est bien réelle.
+En réalité, il s'agit d'une œuvre d'art du collectif belge Captain Boomer, installée pour « exposer une nature épuisée, à nos pieds » et sensibiliser à la fragilité du milieu marin.
+</p>
+        </div>
+        <figure class="s5-photo-wrap reveal">
+          <img src="images/cachalot.png" class="photo-frame" alt="Cachalot échoué près de Rouen">
+
+        </figure>
+      </div>
+    </div>
+
+    <!-- Orque : centré -->
+    <div class="screen s5-animal" data-step="s5-orque" id="s5-orque">
+      <div class="s5-center">
+        <div class="text-block reveal" style="--reveal-offset:24px; --reveal-time:1.4s">
+          <h2 class="headline">Quand l'art devient réalité</h2>
+          <p>Pourtant, quelques années plus tard, l'improbable devient réalité.
+              En 2022, une orque remonte la Seine près de Rouen. L'animal, malade et désorienté, ne survivra pas malgré plusieurs tentatives de sauvetage.
+              La Seine a beaucoup changé, mais cette histoire rappelle que l'équilibre du fleuve reste fragile et que les efforts de préservation doivent se poursuivre.
+
+</p>
+        </div>
+        <figure class="s5-orque-photo reveal">
+          <img src="images/orque.png" class="photo-frame" alt="Orque dans la Seine">
+          <figcaption class="photo-caption" style="text-align:justify">Orque femelle remontant la Seine jusqu'à Rouen — mai 2022</figcaption>
+        </figure>
+      </div>
+    </div>
+
+  </section>
+
+
+  <section id="scene-phoque-trans">
+    <canvas id="phoque-trans-bg" class="bg-sticky"></canvas>
+    <div class="nageur-sticky">
+      <div id="phoque-trans-wrap" style="position:absolute">
+        <img src="images/phoque-nageur.png" id="phoque-trans-img" alt="" aria-hidden="true">
+      </div>
+    </div>
+  </section>
+
+
+  <section id="scene-6" data-theme="warm">
+
+    <canvas id="scene6-bg" class="bg-sticky"></canvas>
+
+    <div class="screen">
+      <div class="text-block reveal" style="--reveal-time:1.2s">
+        <h2 class="headline">Réchauffement climatique : une menace croissante</h2>
+        <p>Le réchauffement climatique perturbe les écosystèmes aquatiques. Selon l’UICN (2023), 25&nbsp;% des poissons d’eau douce sont menacés d’extinction, et 17&nbsp;% sont directement affectés par le changement climatique.</p>
+        <p>La hausse des températures et l’acidification de l’eau réduisent l’oxygène disponible et la nourriture, tout en augmentant les besoins énergétiques des poissons. Résultat&nbsp;: certaines espèces rétrécissent, déclinent ou migrent vers des eaux plus froides, bouleversant les écosystèmes.</p>
+        <p>Avec des océans pouvant se réchauffer de 1 à 4&nbsp;°C d’ici 2100, les scientifiques alertent sur une menace croissante pour la biodiversité aquatique.</p>
+      </div>
+    </div>
+
+    <div id="scene6-viz" class="s6-viz-full">
+      <svg id="s6-svg-carte"></svg>
+    </div>
+
+  </section>
+
+
+  <section id="scene-plongeon-2">
+    <div class="plongeon-sticky" style="background:#1a0c04">
+      <div id="plongeon-2-gradient" class="bg-abs"></div>
+      <img src="images/plongeur.png" id="plongeur-img-2" alt="" aria-hidden="true">
+    </div>
+  </section>
+
+
+  <section id="scene-7" data-theme="sea">
+
+    <canvas id="scene7-bg" class="bg-sticky"></canvas>
+
+    <div class="screen" style="height:auto; padding-top:6rem; padding-bottom:2rem;">
+      <div class="text-block" style="max-width:700px; text-align:center;">
+        <h2 class="headline">À vous maintenant de plonger plus profondément et de découvrir ce qui se cache sous la surface.</h2>
+        <p style="text-align:center;">Chaque point est une station de pêche électrique sur la Seine. Cliquez pour découvrir les espèces qui y vivent.</p>
+      </div>
+    </div>
+
+    <div class="s7-explorer">
+      <div class="s7-controls">
+        <label class="s7-label" for="s7-year-select">Année de pêche</label>
+        <select id="s7-year-select"></select>
+      </div>
+      <div id="s7-map-wrap">
+        <svg id="s7-svg-map"></svg>
+        <div id="s7-tooltip" class="s7-tooltip"></div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <script src="https://unpkg.com/scrollama"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="components/data-loader.js"></script>
+  <script src="components/scrollama-controller.js"></script>
+  <script src="components/reveal.js"></script>
+  <script src="components/squares-bg.js"></script>
+  <script src="components/line-chart.js"></script>
+  <script src="components/meteo-carte.js"></script>
+  <script src="scenes/scene1.js"></script>
+  <script src="scenes/scene-plongeon.js"></script>
+  <script src="scenes/scene2.js"></script>
+  <script src="scenes/scene3.js"></script>
+  <script src="scenes/scene4.js"></script>
+  <script src="scenes/scene-nageur.js"></script>
+  <script src="scenes/scene5.js"></script>
+  <script src="scenes/scene-phoque-trans.js"></script>
+  <script src="scenes/scene6.js"></script>
+  <script src="scenes/scene-plongeon-2.js"></script>
+  <script src="scenes/scene7.js"></script>
+  <script>
+    function initScene8() {}
+  </script>
+  <script src="main.js"></script>
+
+</body>
+</html>

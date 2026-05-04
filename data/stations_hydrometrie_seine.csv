@@ -1,0 +1,120 @@
+code_station,libelle_station,longitude,latitude,libelle_commune
+F012000101,La Seine à Gomméville,4.497756969,47.962033111,GOMMEVILLE
+F012000102,La Seine à Gomméville,4.497756969,47.962033111,GOMMEVILLE
+F200000101,La Seine à Conflans-sur-Seine - Barrage (amont) [VNF],3.687643303,48.547081597,CONFLANS-SUR-SEINE
+F200000102,La Seine à Conflans-sur-Seine - Barrage (aval) [VNF],3.687732621,48.547400191,CONFLANS-SUR-SEINE
+F200000201,Le canal de dérivation de Bernières à Conflans à Conflans-sur-Seine - VNF,3.686585226,48.543883849,CONFLANS-SUR-SEINE
+F210000101,La Seine à Nogent-sur-Seine - Barrage - (Amont),3.505557162,48.500761025,NOGENT-SUR-SEINE
+F210000102,La Seine à Nogent-sur-Seine - Barrage (Aval),3.504897338,48.50053709,NOGENT-SUR-SEINE
+F211000101,La Seine au Mériot - Barrage de Beaulieu (amont),3.454979758,48.482546811,MERIOT
+F211000102,La Seine au Mériot - Barrage de Beaulieu (aval),3.454833016,48.48279027,MERIOT
+F211000201,Le canal de dérivation de Beaulieu à Villiers-sur-Seine à Melz-sur-Seine - Ecluse de Melz (Amont),3.42060159,48.487519808,MELZ-SUR-SEINE
+F211000301,Le canal de dérivation de Beaulieu à Villiers-sur-Seine à Nogent-sur-Seine - Ecluse de Beaulieu (Amont),3.466893909,48.49515878,NOGENT-SUR-SEINE
+F211000302,Le canal de dérivation de Beaulieu à Villiers-sur-Seine à Nogent-sur-Seine - Ecluse de Beaulieu (Aval),3.466702279,48.495260546,NOGENT-SUR-SEINE
+F214000101,Le canal de dérivation de Beaulieu à Villiers-sur-Seine à Villiers-sur-Seine - Ecluse Villiers (Amont),3.365921044,48.4663065,VILLIERS-SUR-SEINE
+F214000102,Le canal de dérivation de Beaulieu à Villiers-sur-Seine à Villiers-sur-Seine - Ecluse Villiers (aval),3.363850986,48.46555546,VILLIERS-SUR-SEINE
+F220000101,La Seine à Noyen-sur-Seine - Barrage du Vezoult (amont),3.322806423,48.451075625,NOYEN-SUR-SEINE
+F220000102,La Seine à Noyen-sur-Seine - Barrage du Vezoult (aval),3.322496449,48.448515853,NOYEN-SUR-SEINE
+F221000101,La Seine à Jaulnes - Barrage (amont),3.269087325,48.420832005,JAULNES
+F221000102,La Seine à Jaulnes - Barrage (aval),3.268675092,48.41951045,JAULNES
+F221000103,La Seine à Jaulnes - Dernier bassin Passe à Poisson,3.26976496,48.419546021,JAULNES
+F221000201,La Seine à Bray-sur-Seine,3.233729202,48.417677189,BRAY-SUR-SEINE
+F240000101,La Seine à Bazoches-lès-Bray - Historique,3.089732416,48.389606226,BAZOCHES-LES-BRAY
+F240000103,La Seine à Bazoches-lès-Bray - Station débitmétrique - barrage (avant 2015),3.189736444,48.424835952,BAZOCHES-LES-BRAY
+F240000104,La Seine à Bazoches-lès-Bray - Barrage de la Grande Bosse (amont),3.19661597,48.424680807,BAZOCHES-LES-BRAY
+F240000105,La Seine à Bazoches-lès-Bray - Barrage de la Grande Bosse (aval),3.186909379,48.424264666,BAZOCHES-LES-BRAY
+F240000106,La Seine à Bazoches-lès-Bray - Station débitmétrique (depuis 2015),3.189641827,48.424836103,BAZOCHES-LES-BRAY
+F240000201,La Seine à la Tombe - Pont de la Tombe,3.090356118,48.389242974,TOMBE
+F240000301,La Seine à Marolles-sur-Seine - Barrage (amont),3.033093192,48.388097132,MAROLLES-SUR-SEINE
+F240000302,La Seine à Marolles-sur-Seine - Barrage (aval),3.032161179,48.388097389,MAROLLES-SUR-SEINE
+F243000101,La Seine à Marolles-sur-Seine - Pont de St Germain Laval [VNF],2.996863834,48.393926995,MAROLLES-SUR-SEINE
+F400000101,La Seine à Montereau-Fault-Yonne - Station limni - Secours CT,2.954789305,48.389658554,MONTEREAU-FAULT-YONNE
+F400000102,La Seine à Montereau-Fault-Yonne - Station débitmétrique,2.954789305,48.389658554,MONTEREAU-FAULT-YONNE
+F400000201,La Seine à Varennes-sur-Seine - Barrage (amont) DRIEAT,2.916757516,48.377168485,VARENNES-SUR-SEINE
+F400000202,La Seine à Varennes-sur-Seine - Barrage (aval) [VNF],2.914099708,48.375574159,VARENNES-SUR-SEINE
+F400000205,La Seine à Varennes-sur-Seine - Barrage (amont) [VNF],2.916757516,48.377168485,VARENNES-SUR-SEINE
+F400000301,La Seine à Saint-Mammès,2.807689598,48.389466217,SAINT-MAMMES
+F440000101,La Seine à Champagne-sur-Seine - Barrage (amont) [VNF],2.792979973,48.399661671,CHAMPAGNE-SUR-SEINE
+F440000102,La Seine à Champagne-sur-Seine - Barrage (aval) [VNF],2.79448719,48.401184725,CHAMPAGNE-SUR-SEINE
+F443000101,La Seine à Bois-le-Roi - Barrage de La Cave (amont),2.708215566,48.482394126,BOIS-LE-ROI
+F443000102,La Seine à Bois-le-Roi - Barrage de La Cave (aval),2.705337174,48.481703316,BOIS-LE-ROI
+F447000101,La Seine à Melun,2.658004633,48.535543099,MELUN
+F447000201,La Seine à Boissise-la-Bertrand - Barrage de Vives-Eaux (amont),2.586148293,48.521452114,BOISSISE-LA-BERTRAND
+F447000202,La Seine à Boissise-la-Bertrand - Barrage de Vives-Eaux (aval) [VNF],2.58439309,48.524207724,BOISSISE-LA-BERTRAND
+F447000203,La Seine à Boissise-la-Bertrand - Vives-eaux amont [VNF],2.587303008,48.520988342,BOISSISE-LA-BERTRAND
+F447000204,La Seine à Boissise-la-Bertrand - Dernier bassin Passe à Poisson,2.587047118,48.522765295,BOISSISE-LA-BERTRAND
+F447000302,La Seine à Saint-Fargeau-Ponthierry - Sainte-Assise - Station débitmétrique,2.547772811,48.536875139,SAINT-FARGEAU-PONTHIERRY
+F449000501,La Seine au Coudray-Montceaux - Barrage (amont) [VNF],2.483580928,48.572371644,COUDRAY-MONTCEAUX
+F449000502,La Seine au Coudray-Montceaux - Barrage (aval) [VNF],2.482014093,48.574550759,COUDRAY-MONTCEAUX
+F449000503,La Seine au Coudray-Montceaux - Dernier bassin Passe à Poisson,2.481133186,48.573209237,COUDRAY-MONTCEAUX
+F449000601,La Seine à Corbeil-Essonnes,2.484841533,48.613738123,CORBEIL-ESSONNES
+F460000301,La Seine à Évry - Barrage (amont) [VNF],2.445826233,48.640620554,EVRY
+F460000302,La Seine à Évry - Barrage (aval) [VNF],2.44333417,48.642668816,EVRY
+F468000101,La Seine à Ablon-sur-Seine - Barrage (amont) [VNF],2.416139463,48.717501657,ABLON-SUR-SEINE
+F468000102,La Seine à Ablon-sur-Seine - Barrage (aval) [VNF],2.419300946,48.719235042,ABLON-SUR-SEINE
+F487000501,L'Yerres à Crosne - Yerres aval - DRIEAT,2.448002657,48.719954856,CROSNE
+F487000502,L'Yerres à Crosne - SR1 -VSG - Barrage amont [SYAGE],2.448040208,48.719804443,CROSNE
+F487000503,L'Yerres à Crosne - SR1 -VSG - Barrage aval [SYAGE],2.448002657,48.7199407,CROSNE
+F487000901,L'Yerres à Villeneuve-Saint-Georges - SR10_PY [SYAGE],2.445549063,48.725112141,VILLENEUVE-SAINT-GEORGES
+F490000101,La Seine à Alfortville - Historique [avant 1966],2.417891519,48.780640435,ALFORTVILLE
+F490000103,La Seine à Alfortville - historique [1990-1997],2.418295494,48.780238495,ALFORTVILLE
+F490000104,La Seine à Alfortville - Station débitmétrique [>1997],2.418295494,48.780238495,ALFORTVILLE
+F490000105,La Seine à Alfortville - Barrage de Port à l'Anglais (amont) [VNF],2.419361449,48.798186693,ALFORTVILLE
+F490000106,La Seine à Alfortville - Barrage de Port à l'Anglais (aval) [VNF],2.417356239,48.799759864,ALFORTVILLE
+F490000107,La Seine à Alfortville - Historique [1966-1990],2.418257412,48.78047654,ALFORTVILLE
+F700000101,La Seine à Paris - Pont National - Observateur,2.385781272,48.827779434,PARIS
+F700000102,La Seine à Paris - Austerlitz - station limni - secours CT,2.365510635,48.84468962,PARIS
+F700000103,La Seine à Paris - Austerlitz [>2006] - Station débitmétrique,2.365510635,48.84468962,PARIS
+F700000105,La Seine à Paris - Pont Royal - observateur,2.33030745,48.860056607,PARIS
+F700000109,La Seine à Paris - Austerlitz - historique - avant 1966,2.365515502,48.845409133,PARIS
+F700000110,La Seine à Paris - Austerlitz - historique - de 1966 à 1973,2.365510635,48.84468962,PARIS
+F700000111,La Seine à Paris - Austerlitz - historique - de 1974 à 1989,2.365510635,48.84468962,PARIS
+F700000112,La Seine à Paris - Pont des Invalides [VNF],2.310558403,48.864133958,PARIS
+F704000101,La Seine à Suresnes - Barrage (amont),2.232197144,48.870178682,SURESNES
+F704000102,La Seine à Suresnes - Barrage (aval) [VNF],2.234056906,48.871647547,SURESNES
+F704000103,La Seine à Suresnes - Suresnes Amont [VNF],2.232207064,48.870430564,SURESNES
+F712000102,La Seine à Chatou - Barrage (aval),2.164283713,48.892702188,CHATOU
+H002001001,La Seine à Quemigny-sur-Seine [Cosne],4.669532629,47.678080475,QUEMIGNY-SUR-SEINE
+H010001001,La Seine à Nod-sur-Seine,4.570340101,47.764482229,NOD-SUR-SEINE
+H010002001,La Seine à Plaines-Saint-Lange,4.480817333,47.995812801,PLAINES-SAINT-LANGE
+H011001001,La Seine [source] à Châtillon-sur-Seine,4.579452499,47.859645051,CHATILLON-SUR-SEINE
+H021001001,La Seine à Polisy,4.381265427,48.063770194,POLISY
+H040001001,La Seine à Bar-sur-Seine,4.375513066,48.117792182,BAR-SUR-SEINE
+H040002001,La Seine à Courtenot,4.3302482,48.145121375,COURTENOT
+H041301001,La Sarce à Virey-sous-Bar,4.30224307,48.141519048,VIREY-SOUS-BAR
+H050301001,L'Hozain à Buchères [Courgerennes],4.109565108,48.246030328,BUCHERES
+H080001201,La Seine [partielle] à Troyes [Tauxelles],4.076922028,48.309383002,TROYES
+H081001001,La Seine à Méry-sur-Seine - Avant création grands lacs,3.889608214,48.507310079,MERY-SUR-SEINE
+H081001002,La Seine à Méry-sur-Seine,3.889608214,48.507310079,MERY-SUR-SEINE
+H170001001,La Seine à Pont-sur-Seine,3.594541455,48.52369033,PONT-SUR-SEINE
+H300000201,La Seine à Poissy,2.038134962,48.936992151,POISSY
+H308000101,La Seine à Limay [Mantes],1.725413792,48.993152596,LIMAY
+H308000201,La Seine à Méricourt,1.611999858,49.02364966,MERICOURT
+H308000203,La Seine à Méricourt - Barrage (amont) [VNF],1.611852868,49.0236205,MERICOURT
+H308000204,La Seine à Méricourt - Barrage (aval) [VNF],1.619841791,49.03164505,MERICOURT
+H320000101,La Seine à Vernon - Rive gauche (embarcadère),1.488942995,49.096330409,VERNON
+H320000104,La Seine à Vernon - Station débitmétrique (>2006),1.488942995,49.096330409,VERNON
+H322011001,La Seine à Poses - aval barrage - Station partenaire VNF,1.235016374,49.312402431,POSES
+H322011002,La Seine à Poses - [1941-1973],1.241274943,49.308593038,POSES
+H322011003,La Seine à Poses - Station débitmétrique ultrason amont barrage,1.242027257,49.308243562,POSES
+H322011004,La Seine à Poses - [1974-1989],1.237776055,49.31118552,POSES
+H322011005,La Seine à Poses - Poses amont - bief partiel (bras des écluses) - VNF,1.238538244,49.312144807,POSES
+H327000101,La Seine à Pont-de-l'Arche - Station partenaire HAROPA,1.150022757,49.310007824,PONT-DE-L'ARCHE
+H501011001,La Seine à Elbeuf - Station partenaire HAROPA,1.013129229,49.292510095,ELBEUF
+H501012001,La Seine à Oissel - Station partenaire HAROPA,1.103415254,49.338471815,OISSEL
+H503011001,La Seine à Rouen - Station partenaire HAROPA,1.071962329,49.443323326,ROUEN
+H505011001,La Seine à Petit-Couronne - Station partenaire HAROPA,1.01184828,49.385761125,PETIT-COURONNE
+H505012001,La Seine à la Bouille - Station partenaire HAROPA,0.928107796,49.353873234,BOUILLE
+H505013001,La Seine à Mauny [Val-des-Leux] - Station partenaire HAROPA,0.921635025,49.402452203,MAUNY
+H505104001,La Seine à Duclair - Station partenaire HAROPA,0.874162641,49.480417535,DUCLAIR
+H510011001,La Seine au Mesnil-sous-Jumièges - Station partenaire HAROPA,0.866920489,49.413143882,MESNIL-SOUS-JUMIEGES
+H510012001,La Seine à Heurteauville - Station partenaire HAROPA,0.815662417,49.44805162,HEURTEAUVILLE
+H511902010,La Sainte-Gertrude [partielle] à Caudebec-en-Caux,0.726201742,49.525761562,RIVES-EN-SEINE
+H511903020,L'Ambion à Caudebec-en-Caux,0.722275375,49.525535034,RIVES-EN-SEINE
+H512011001,La Seine à Caudebec-en-Caux - Station partenaire HAROPA,0.714335675,49.523623425,RIVES-EN-SEINE
+H512012001,La Seine à Vatteville-la-Rue - Station partenaire HAROPA,0.66924225,49.480353085,VATTEVILLE-LA-RUE
+H512013001,La Seine à Aizier - Station partenaire HAROPA,0.624559942,49.432187794,AIZIER
+H512014001,La Seine à Petiville [St-Léonard] - Station partenaire HAROPA,0.54972265,49.46025345,PETIVILLE
+H514011001,La Seine à Tancarville - Station partenaire HAROPA,0.467192821,49.476890837,TANCARVILLE
+H700011001,La Seine à Fatouville-Grestain - Station partenaire HAROPA,0.318478703,49.430802144,FATOUVILLE-GRESTAIN
+H704011001,La Seine à Honfleur - Station partenaire HAROPA,0.232790766,49.427784883,HONFLEUR
